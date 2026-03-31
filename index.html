@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="maincontainer">
+    <h1 class="heading">Signup</h1>
+    <form class="formelements">
+        <input type="text" class="inputfield" placeholder="Full Name" required>
+        <input type="email" class="inputfield" placeholder="Email" required>
+        <input type="password" class="inputfield" placeholder="Password" required>
+        <input type="password" class="inputfield" placeholder="Confirm Password" required>
+        <input type="date" class="inputfield" required>
+        <div class="radiobuttons">
+            <input type="radio" name="work" id="student" value="student" required>
+            <label class="labels" for="student">Student</label>
+            <input type="radio" name="work" id="Employee" value="Employee" required>
+            <label class="labels" for="Employee">Employee</label>
+        </div>
+        <div>
+            <input type="checkbox" id="check" required>
+            <label for="check">I agree to all the Terms and conditions</label>
+        </div>
+        <button class="subbtn" type="submit">Signup</button>
+    </form>
+    </main>
+</body>
+</html>
